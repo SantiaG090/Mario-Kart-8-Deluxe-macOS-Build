@@ -1,5 +1,5 @@
 # Mario Kart 8 Deluxe — macOS Build
-
+[![Engineering Validation](https://github.com/SantiaG090/Mario-Kart-8-Deluxe-macOS-Build/actions/workflows/validate.yml/badge.svg)](https://github.com/SantiaG090/Mario-Kart-8-Deluxe-macOS-Build/actions/workflows/validate.yml)
 Apple Silicon gaming engineering project focused on ARM64 integration,
 Metal graphics performance, runtime configuration and macOS
 application packaging.
@@ -58,7 +58,7 @@ Occasional frame-time spikes were observed outside the final sample.
 - [x] Complete race gameplay testing
 - [x] Audio playback testing
 - [x] macOS application packaging
-- [ ] Automated repository validation
+- [x] Automated repository validation
 - [ ] Extended compatibility testing
 
 ## Credits
